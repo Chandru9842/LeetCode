@@ -1,33 +1,32 @@
 class Solution {
-    public int robber(int []nums){
-         int n=nums.length;
-        int[]dp=new int[nums.length];
-        dp[0]=nums[0];
-        dp[1]=Math.max(nums[0],nums[1]);
-        for(int i=2;i<nums.length;i++){
-            dp[i]=Math.max(nums[i]+dp[i-2],dp[i-1]);
+    private int solve(int[]dp,int i,int end,int[]nums){
+        int prev2=nums[i];
+        int prev1=Math.max(nums[i],nums[i+1]);
+        int max=0;
+        for(int j=i+2;j<end;j++){
+            max=Math.max(nums[j]+prev2,prev1);
+            prev2=prev1;
+            prev1=max;
         }
-        return dp[n-1];
-        
+        return prev1;
     }
+   
     public int rob(int[] nums) {
-          if (nums.length == 1){
-    return nums[0];
-      }
+        int n=nums.length;
+        if(n==1){
+            return nums[0];
+        }
+        if(n==2){
+            return Math.max(nums[0],nums[1]);
+        }
+        int[]dp1=new int[n];
+        int[]dp2=new int[n];
+        Arrays.fill(dp1,-1);
+        Arrays.fill(dp2,-1);
+        int first=solve(dp1,0,n-1,nums);
+        int second=solve(dp2,1,n,nums);
+        return Math.max(first,second);
 
-      if (nums.length == 2){
-    return Math.max(nums[0],nums[1]);
-      }
-       int[]skiplast=new int[nums.length-1];
-       int[]skipfirst=new int[nums.length-1];
-
-       for(int i=0;i<nums.length-1;i++){
-        skiplast[i]=nums[i];
-        skipfirst[i]=nums[i+1];
-       }
-       int loopskiplast=robber(skiplast);
-       int loopskipfirst=robber(skipfirst);
-       return Math.max(loopskiplast,loopskipfirst);
-
+        
     }
 }
