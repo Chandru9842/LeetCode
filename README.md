@@ -213,6 +213,7 @@
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/Chandru9842/LeetCode/tree/master/3517-smallest-palindromic-rearrangement-i) |
 | [3518-smallest-palindromic-rearrangement-ii](https://github.com/Chandru9842/LeetCode/tree/master/3518-smallest-palindromic-rearrangement-ii) |
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/Chandru9842/LeetCode/tree/master/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii) |
+| [3894-traffic-signal-color](https://github.com/Chandru9842/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Counting
 |  |
 | ------- |
@@ -408,6 +409,7 @@
 | [3360-stone-removal-game](https://github.com/Chandru9842/LeetCode/tree/master/3360-stone-removal-game) |
 | [3842-toggle-light-bulbs](https://github.com/Chandru9842/LeetCode/tree/master/3842-toggle-light-bulbs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Chandru9842/LeetCode/tree/master/3867-sum-of-gcd-of-formed-pairs) |
+| [3894-traffic-signal-color](https://github.com/Chandru9842/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -635,6 +637,7 @@
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/Chandru9842/LeetCode/tree/master/3789-minimum-cost-to-acquire-required-items) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Chandru9842/LeetCode/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3870-count-commas-in-range](https://github.com/Chandru9842/LeetCode/tree/master/3870-count-commas-in-range) |
+| [3894-traffic-signal-color](https://github.com/Chandru9842/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Sorting
 |  |
 | ------- |
