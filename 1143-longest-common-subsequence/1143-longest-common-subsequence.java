@@ -4,7 +4,7 @@ class Solution {
             return 0;
         }
         if(text1.charAt(i)==text2.charAt(j)){
-            return 1+solve(i+1,j+1,text1,text2,dp);
+            dp[i][j]=1+solve(i+1,j+1,text1,text2,dp);
         }
         if(dp[i][j]!=-1){
             return dp[i][j];
