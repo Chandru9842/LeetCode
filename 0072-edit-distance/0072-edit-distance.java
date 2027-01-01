@@ -47,11 +47,11 @@ class Solution {
         // }
         // return dp[n][m];
 
-        if(word2.length()>word1.length()){
-            String temp=word1;
-            word1=word2;
-            word2=temp;
-        }
+        // if(word2.length()>word1.length()){
+        //     String temp=word1;
+        //     word1=word2;
+        //     word2=temp;
+        // }
         int n=word1.length();
         int m=word2.length();
         int[]prev=new int[m+1];
